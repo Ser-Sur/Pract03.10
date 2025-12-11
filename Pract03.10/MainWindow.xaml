@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Pract03._10"
         mc:Ignorable="d"
-        Title="MainWindow" Height="640" Width="800">
+        Title="Практос №10" Height="640" Width="800" ResizeMode="NoResize">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="3*"/>
