@@ -1,0 +1,42 @@
+﻿<Window x:Class="Pract03._10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pract03._10"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="640" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="3*"/>
+            <RowDefinition Height="3*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <ListBox x:Name="lbList" Grid.RowSpan="7"/>
+        <TextBox x:Name="tbName" Text="" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="235" Grid.ColumnSpan="2" Margin="0,15,0,0"/>
+        <TextBox x:Name="tbPrice" Text="" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="100" Margin="0,15,0,0"/>
+        <TextBox x:Name="tbQuantity" Text="" Grid.Column="2" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="100" Margin="0,15,0,0"/>
+        <Button x:Name="btnSaveAdd" Click="btnSaveAdd_Click" Content="Сохранить / добавить" Grid.Column="1" Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="235" Grid.ColumnSpan="2" FontSize="16"/>
+        <Button x:Name="btnDelete" Click="btnDelete_Click" Content="Удалить" Grid.Column="1" Grid.Row="4" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="100" FontSize="16"/>
+        <Button x:Name="btnClear" Click="btnClear_Click" Content="Очистить" Grid.Column="2" Grid.Row="4" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="100" FontSize="16"/>
+        <Button x:Name="btnInfo" Click="btnInfo_Click" Content="О программе" Grid.Column="1" Grid.Row="5" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="235" Grid.ColumnSpan="2" FontSize="16"/>
+        <Button x:Name="btnExit" Click="btnExit_Click" Content="Выход" Grid.Column="1" Grid.Row="6" HorizontalAlignment="Center" VerticalAlignment="Center" Height="50" Width="235" Grid.ColumnSpan="2" FontSize="16"/>
+        <Label Content="Название" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="17,15,0,0" FontSize="16"/>
+        <Label Content="Цена" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="17,15,0,0" FontSize="16"/>
+        <Label Content="Количество" Grid.Column="2" Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="17,15,0,0" FontSize="16"/>
+        <StackPanel Grid.Column="1" Grid.Row="2" Grid.ColumnSpan="2">
+            <CheckBox IsChecked="True" Click="cbProduct_Click" Content="Продукт" x:Name="cbProduct" Margin="10,5,0,0" FontSize="16"/>
+            <CheckBox Click="cbHouseholdChem_Click" Content="Бытовая химия" x:Name="cbHouseholdChem" Margin="10,5,0,0" FontSize="16"/>
+            <CheckBox Click="cbDrink_Click" Content="Напиток" x:Name="cbDrink" Margin="10,5,0,0" FontSize="16"/>
+        </StackPanel>
+    </Grid>
+</Window>
